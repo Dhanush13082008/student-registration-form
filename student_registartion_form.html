@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <meta name="description" content="student registration form">
+    <meta name="robot" content="NOINDEX,NOFOLLOW">
+</head>
+<body>
+    <form action="back.php">
+        <label for="h"><strong>Name:</strong></label><br>
+        <div>
+            <input type="text" name="myname" placeholder="enter name" id="h">
+        </div>
+        <br>
+        <label for="y"><strong>Email:</strong></label><br>
+        <div>
+            <input type="email" name="myemail" placeholder="enter email" id="y">
+        </div>
+        <br>
+        <label for="o"><strong>Password</strong></label><br>
+        <div>
+            <input type="password" name="myPASS" placeholder="enter password" id="o">
+        </div>
+        <br>
+        <strong>Gender:</strong>
+        <br>
+        <label for="male">MALE</label>
+        <input type="radio" name="gender" id="male">
+        <label for="female">FEMALE</label>
+        <input type="radio" name="gender" id="female">
+        <label for="oth">OTHER</label>
+        <input type="radio" name="gender" id="oth">
+        <br>
+        <br>
+        <strong>Select Your Hobbies</strong><br>
+
+        <div>
+            <label for="stud">studying</label>
+            <input type="checkbox" name="mystd" id="stud">
+        </div>
+        <div>
+            <label for="pg">playing games</label>
+            <input type="checkbox" name="myplay" id="pg">
+        </div>
+        <div>
+            <label for="red">reading books</label>
+            <input type="checkbox" name="myred" id="red">
+        </div>
+        <br>
+        <div>
+            <label for="j"><STrong>BRANCH</STrong></label>
+            <div>
+                <select name="br" id="j">
+                    <option value="Cse">CSE</option>
+                    <option value="ECe">ECE</option>
+                    <option value="mech">MECHANICAL</option>
+                    <option value="CIVIL">CIVIL</option>
+                </select>
+            </div>
+        </div>
+        <br>
+        <br>
+        <input type="submit" value="submit here">
+        <br>
+        <br>
+        <input type="reset" value="reset">
+
+
+    </form>
+</body>
+</html>
